@@ -6,3 +6,6 @@ render();
 const lily={name:'Lily',owner:'Lily’s human',breed:'Breed to be added',age:'?',dist:'1.5',score:96,img:'assets/lily.jpg',traits:['♡ Little companion','🐾 Meet me gently','☁ Cosy moments']};dogs.push(lily);
 const nomineesBeforeLily=nominees;nominees=()=>[...nomineesBeforeLily(),{name:'Lily',img:lily.img,owner:'Community demo',votes:38}];
 render();
+
+// Feature the owner's pets first without changing the sample profiles.
+dogs.sort((a,b)=>{const rank=n=>n==='Bunji'?0:n==='Lily'?1:2;return rank(a.name)-rank(b.name)});index=0;render();
