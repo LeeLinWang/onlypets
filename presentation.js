@@ -19,7 +19,8 @@ frame.addEventListener('load',()=>{ready=typeof frame.contentWindow.demoScene===
 
 function replayFeature(){if(ready)frame.contentWindow.demoScene(scene)}
 
-// Fixed iPhone 17 Pro Max display proportions (Apple: 1320 × 2868).
+// Set handset geometry once per browser-window size, never per chapter.
 const answerCard=document.querySelector('.walkthrough'),phoneFrame=document.querySelector('.phone');
-function fitPhoneToCard(){const ratio=2868/1320;const stage=document.querySelector('.prototype-stage');const available=stage.clientWidth-40;const heightLimit=window.innerWidth>720?Math.min(930,Math.max(610,window.innerHeight-170)):Math.min(830,window.innerHeight>800?window.innerHeight-100:760);const width=Math.min(440,available,heightLimit/ratio);const height=Math.round(width*ratio);phoneFrame.style.width=width+'px';phoneFrame.style.height=height+'px';if(window.innerWidth>720)answerCard.style.height=height+'px';else answerCard.style.removeProperty('height')}
-new ResizeObserver(fitPhoneToCard).observe(document.querySelector('.prototype-stage'));window.addEventListener('resize',fitPhoneToCard);fitPhoneToCard();
+let phoneViewportKey='';
+function fitPhoneToCard(){const vw=window.innerWidth,vh=window.innerHeight,key=vw+'x'+vh;if(key===phoneViewportKey)return;phoneViewportKey=key;const ratio=2868/1320;const available=vw<=720?vw-64:vw<=1050?296:((Math.min(1450,vw)-54)*.9/2.1)-60;const heightLimit=vw>720?Math.min(930,Math.max(610,vh-170)):Math.min(830,vh>800?vh-100:760);const width=Math.floor(Math.min(440,available,heightLimit/ratio));const height=Math.round(width*ratio);phoneFrame.style.width=width+'px';phoneFrame.style.height=height+'px';if(vw>720)answerCard.style.height=height+'px';else answerCard.style.removeProperty('height')}
+window.addEventListener('resize',fitPhoneToCard);fitPhoneToCard();
