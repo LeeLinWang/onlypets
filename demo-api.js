@@ -3,3 +3,6 @@ window.demoScene=function(i){closeModal();switch(i){case 0:go('Discover');break;
 
 const oldNominees=nominees;nominees=()=>[...oldNominees(),{name:'Bunji',img:bunji.img,owner:'Community demo',votes:45}];
 render();
+const lily={name:'Lily',owner:'Lily’s human',breed:'Breed to be added',age:'?',dist:'1.5',score:96,img:'assets/lily.jpg',traits:['♡ Little companion','🐾 Meet me gently','☁ Cosy moments']};dogs.push(lily);
+const nomineesBeforeLily=nominees;nominees=()=>[...nomineesBeforeLily(),{name:'Lily',img:lily.img,owner:'Community demo',votes:38}];
+render();
