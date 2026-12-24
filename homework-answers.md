@@ -1,6 +1,6 @@
-# OnlyPets — Homework presentation answers
+# OnlyPets — Homework answers
 
-## 1. What is the purpose of the platform? What makes it different?
+## 1. What is the purpose of the platform? What makes it different from the other platforms?
 
 - Connect like-minded pet owners for friendships, walking buddies and pet playdates.
 - Combine pet matching, owner interests and a feed for photos, advice and local activities.
@@ -48,21 +48,9 @@
 - OnlyPets+: US$5/month for unlimited likes, advanced filters, profile boosts and extra perks.
 - Clearly labelled business sponsorships, sponsored events and booking commissions add revenue without altering compatibility scores.
 
-## 9. Is popularity a metric of the platform?
+## 9. Any other aspect you think is important, e.g., is popularity a metric of the platform, are there any features related to mental health, how would different people be welcomed to the platform, etc.
 
-- Popularity does not define a pet’s value; likes and community votes are optional fun.
-- Recommend connections by compatibility and interests rather than popularity.
-- Measure useful connections, successful playdates, owner satisfaction and safety outcomes.
-
-## 10. Are there features related to mental health and wellbeing?
-
-- Optional break reminders encourage owners to close the app and spend time outside.
-- Suggest a walk, pet playtime or an in-person meetup instead of more scrolling.
-- Offer notification and popularity-count controls; support local friendships without claiming to provide mental-health care.
-
-## 11. How would different people be welcomed to the platform?
-
-- Welcome different ages, backgrounds, experience levels and pet types without discrimination or shaming.
-- Match suitable companions for shy, energetic, older or disabled pets.
-- Use readable text, labelled controls and accessible navigation; keep community activities free.
+- Popularity: prioritise compatible connections, successful playdates and safety; likes and community votes are optional.
+- Wellbeing: offer break reminders to close the app for walks, pet playtime or meetups, plus notification controls.
+- Inclusion: welcome different owners and pet needs, prohibit discrimination, and provide readable controls and free community activities.
 
