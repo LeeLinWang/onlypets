@@ -1,18 +1,194 @@
 const scenes=[
-['THE CONCEPT',20,'What is OnlyPets, and what problem does it solve?','OnlyPets helps pets socialise while their owners build real friendships.',['Find compatible pets nearby, then meet in public.','Connect matching, sharing and playdate planning in one app.','The value proposition: happier pets and a stronger local community.'],'Swipe to meet Bunji and Lily, then open a pawfect match in Messaging.',['REAL-WORLD VALUE','ONLINE → OFFLINE']],
-['THE PEOPLE',20,'Who is it designed for?','Pet owners looking for companionship, advice and a welcoming local pack.',['New owners can find experienced neighbours.','Owners share interests, availability and pet temperament.','Event organisers and pet-friendly businesses join the same platform.'],'Meet Bunji and create or edit a pet profile.',['CLEAR USER NEEDS','MULTI-SIDED PLATFORM']],
-['INNOVATION & ENJOYMENT',25,'What makes it innovative and enjoyable?','A playful match becomes a reason to head outside together.',['Swipe to like, pass or save a pet.','Mutual matches unlock owner conversations.','Pet of the Week adds a light community ritual.'],'A pawfect match appears. Tap “Open Messaging” to watch the owners arrange a walk.',['PET MATCHING','COMMUNITY PARTICIPATION']],
-['PERSONALISATION',25,'How does personalisation work?','Compatibility combines pet temperament, energy, shared interests and proximity.',['Profiles record favourite activities and owner availability.','Distance and social suitability help owners choose a buddy.','This prototype uses fixed sample scores; live ranking is proposed.'],'Open preferences and adjust distance or temperament. Fixed compatibility scores are labelled as sample data.',['PERSONAL RELEVANCE','USER CONTROL']],
-['SOCIAL CONNECTION',20,'Why is it a social media platform?','Owners create pet stories and connections that other people can respond to.',['Post pet photos, like moments, comment and share with friends.','Vote for Pet of the Week, including Stella and Bunji.','More owners create more matching opportunities: direct network effects.'],'Browse the feed and cast your community vote.',['USER-GENERATED CONTENT','DIRECT NETWORK EFFECTS']],
-['INCLUSION & ACCESSIBILITY',20,'How is it inclusive and accessible?','Owners and pets need different kinds of social experiences.',['Pet tags help distinguish gentle, playful and needs-space companions.','Free membership includes public events and mutual-match messaging.','Labelled controls, keyboard navigation and reduced motion support access.'],'Explore public spaces and activities around Shanghai.',['DIFFERENT NEEDS','ESSENTIALS STAY FREE']],
-['SAFETY & MODERATION',25,'How does it protect users?','A blue tick connects owner identity checks with pet vaccination records.',['Onboarding verifies email, phone number, government ID and pet vaccination certificates.','Tap the blue tick for status. Document checks here use fictional samples; production needs secure review.','Five-paw reviews, reporting and blocking complement trained moderation and appeals.'],'Complete the sample onboarding to see the blue tick appear on Profile.',['REPORT & BLOCK','TRUST & ACCOUNTABILITY']],
-['PRIVACY & WELLBEING',25,'How does it protect privacy and wellbeing?','People control introductions and share an approximate neighbourhood.',['No exact home address is displayed.','Photos and interactions are saved locally in this prototype.','Public first meetups and real-world friendships give scrolling a purpose.'],'Review the privacy explanation inside the phone.',['APPROXIMATE LOCATION','MEANINGFUL CONNECTION']],
-['SOCIAL RESPONSIBILITY',20,'How is it socially responsible?','A good meetup respects people, animals and shared public places.',['Use leads, give pets space and follow venue rules.','Report observed behaviour respectfully, without breed stereotypes.','Label sponsored recommendations and support responsible adoption events.'],'Confirm the park invitation, then see the playdate ready in the calendar.',['ANIMAL WELFARE','RESPECT THE COMMUNITY']],
-['ETHICAL BUSINESS MODEL',20,'How will it earn money ethically?','OnlyPets captures value through optional upgrades and transparent partnerships.',['OnlyPets+: S$9.99/month for unlimited likes, boosts and advanced filters.','Clearly labelled local ads, sponsored events and proposed booking commissions.','More owners attract businesses; more useful venues attract owners: indirect network effects.'],'Explore OnlyPets+ and a sponsored café listing.',['VALUE CAPTURE','INDIRECT NETWORK EFFECTS']],
-['PROTOTYPE & EVALUATION',20,'Does the prototype demonstrate the idea successfully?','It connects pet discovery, community sharing and real-life planning.',['Profiles, likes, posts, votes, chat and invitations work locally.','Matches, verification, moderation, payments and bookings are simulated.','Next: test usability, matching quality and meetup safety with pet owners.'],'Open a pet’s chat to watch the simulated conversation, then tap “Plan a playdate” to send an invitation.',['WORKING DEMO','CLEAR LIMITATIONS']]
+  [
+    "PURPOSE & DIFFERENCE",
+    20,
+    "What is the purpose of the platform? What makes it different?",
+    "",
+    [
+      "Help pet owners meet like-minded people, find pet companions and arrange playdates.",
+      "Share pet photos, experiences and advice with a welcoming local community.",
+      "Combine pet compatibility, owner interests and nearby activities in one app.",
+      "Measure success through real friendships and suitable meetups—not endless scrolling."
+    ],
+    "Discover Bunji and Lily, like a pet, then open your pawfect match in Messaging.",
+    [
+      "PET FRIENDSHIPS",
+      "ONLINE → OFFLINE"
+    ]
+  ],
+  [
+    "ALLOWED CONTENT",
+    20,
+    "What content is allowed? What are users sharing?",
+    "",
+    [
+      "Pet photos, videos, everyday stories and creative captions.",
+      "Training experiences, care tips and recommendations for pet-friendly places.",
+      "Playdate invitations, community activities and adoption events from recognised organisations.",
+      "Personal care experiences are welcome; health advice must not replace veterinary care."
+    ],
+    "Browse Bunji and Lily’s posts, like or comment, then tap + to share your own pet.",
+    [
+      "PET CONTENT",
+      "COMMUNITY KNOWLEDGE"
+    ]
+  ],
+  [
+    "PROHIBITED CONTENT",
+    25,
+    "What content is prohibited or removed?",
+    "",
+    [
+      "Animal cruelty, animal fighting and dangerous challenges.",
+      "Harassment, hate speech, threats and exposure of private information.",
+      "Scams, spam, misleading advertisements and harmful medical claims.",
+      "Illegal animal sales and irresponsible breeding promotions."
+    ],
+    "Open a post’s options to report harmful or inappropriate content.",
+    [
+      "ANIMAL WELFARE",
+      "CLEAR BOUNDARIES"
+    ]
+  ],
+  [
+    "CONFLICT",
+    25,
+    "How do you deal with conflict?",
+    "",
+    [
+      "Let owners block unwanted contact and report posts, messages or playdate incidents.",
+      "Review evidence and relevant accounts; prioritise urgent safety concerns.",
+      "Use proportionate action: reminders, restrictions or account suspension.",
+      "Require respectful, factual reviews and provide an appeal process."
+    ],
+    "Explore the report and block controls on a pet profile.",
+    [
+      "REPORT & BLOCK",
+      "FAIR REVIEW"
+    ]
+  ],
+  [
+    "MODERATION",
+    20,
+    "Who is moderating? How much moderation is needed?",
+    "",
+    [
+      "Trained human moderators make decisions, supported by automated flagging tools.",
+      "Use pet welfare specialists for difficult animal-safety cases.",
+      "Allow routine pet posts without pre-approval; review reports and suspicious activity closely.",
+      "Prioritise serious harm, explain decisions and allow appeals. Live moderation is proposed."
+    ],
+    "See how a report would move from triage to human review and an appeal.",
+    [
+      "HUMAN ACCOUNTABILITY",
+      "PROPORTIONATE MODERATION"
+    ]
+  ],
+  [
+    "FREEDOM & RULES",
+    20,
+    "How much freedom do users have? Are there any specific rules?",
+    "",
+    [
+      "Express yourself, share opinions, choose connections and organise activities.",
+      "Respect other people, protect animals and obtain permission before posting others.",
+      "Disagreement is allowed; threats, cruelty and harassment are not.",
+      "Keep personal information private and follow public-venue and meetup rules."
+    ],
+    "Review the community rules, then share a pet moment through the + button.",
+    [
+      "CREATIVE FREEDOM",
+      "MUTUAL RESPECT"
+    ]
+  ],
+  [
+    "CREATIVITY & SAFETY",
+    25,
+    "How do you balance creativity and safety?",
+    "",
+    [
+      "Encourage playful captions, pet stories, themed events and community activities.",
+      "Check email, phone number, government ID and pet vaccination certificates during onboarding.",
+      "Make the blue tick open verification details; keep identity documents private.",
+      "Offer reporting, blocking and public-meetup guidance. Verification cannot guarantee safe behaviour."
+    ],
+    "Complete the sample onboarding and see the blue tick on Profile. All document checks are simulated.",
+    [
+      "BLUE-TICK VERIFICATION",
+      "SAFE PARTICIPATION"
+    ]
+  ],
+  [
+    "MAKING MONEY",
+    25,
+    "How would you make money?",
+    "",
+    [
+      "Free: basic matching, mutual-match messaging, posting and public activities.",
+      "OnlyPets+: US$5 per month for unlimited likes, advanced filters, profile boosts and extra perks.",
+      "Earn additional revenue from clearly labelled business sponsorships, sponsored events and booking commissions.",
+      "Keep safety features free and keep paid promotion separate from compatibility scores."
+    ],
+    "Explore the US$5/month membership and the sponsored café posts in Feed.",
+    [
+      "OPTIONAL MEMBERSHIP",
+      "BUSINESS SPONSORSHIPS"
+    ]
+  ],
+  [
+    "POPULARITY",
+    20,
+    "Is popularity a metric of the platform?",
+    "",
+    [
+      "A pet’s value and an owner’s visibility should not depend on popularity.",
+      "Likes and optional community votes are lighthearted activities, not the main goal.",
+      "Prioritise compatibility and interests when suggesting connections.",
+      "Measure useful connections, successful playdates, owner satisfaction and safety outcomes."
+    ],
+    "Try Bunji’s community vote in Feed; participation is optional.",
+    [
+      "CONNECTION OVER COUNTS",
+      "OPTIONAL VOTING"
+    ]
+  ],
+  [
+    "WELLBEING",
+    20,
+    "Are there features related to mental health and wellbeing?",
+    "",
+    [
+      "Use optional break reminders to encourage owners to spend time outside the app.",
+      "Prompt a walk, playtime with a pet or an in-person meetup instead of more scrolling.",
+      "Offer optional notifications, clear stopping points and control over popularity counts.",
+      "Build supportive local friendships that can reduce loneliness; the app is not a mental-health service."
+    ],
+    "Preview a ‘Take a paws’ reminder and use Explore to find somewhere to walk.",
+    [
+      "BREAK REMINDERS",
+      "MORE TIME OUTSIDE"
+    ]
+  ],
+  [
+    "WELCOME & INCLUSION",
+    20,
+    "How would different people be welcomed to the platform?",
+    "",
+    [
+      "Welcome owners of different ages, backgrounds, experience levels and pet types.",
+      "Help owners find suitable company for shy, energetic, older or disabled pets.",
+      "Use readable text, labelled controls and accessible navigation; keep community activities free.",
+      "Prohibit discrimination and shaming over a pet’s breed, appearance or an owner’s circumstances."
+    ],
+    "Review pet temperament and owner preferences, then find a suitable walking buddy.",
+    [
+      "EVERY OWNER WELCOME",
+      "DIFFERENT PET NEEDS"
+    ]
+  ]
 ];
 let scene=0,free=false,ready=false;const frame=document.querySelector('#prototype');
-function tourGo(i){scene=(i+scenes.length)%scenes.length;const s=scenes[scene];document.querySelector('#answer').innerHTML=`<div class="chapterline"><span class="qnumber">Q${String(scene+1).padStart(2,'0')} / 11</span><span>${s[0]}</span><span class="duration">≈ ${s[1]} sec</span></div><h1>${s[2]}</h1><p class="answer-lead">${s[3]}</p><ul class="answer-points">${s[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="mockup-note"><span class="noteicon">✧</span><div><small>ON THE MOCKUP</small><p>${s[5]}</p><button class="show-feature" onclick="replayFeature()">Show this feature ↗</button></div></div><div class="tags">${s[6].map(t=>`<span>${t}</span>`).join('')}</div><p class="source-note">Shanghai · Interactive university prototype<br>Question structure follows the linked ROAM presentation. Sample data and local interactions.</p>`;document.querySelector('#tour-footer').innerHTML=`<div class="track"><i style="width:${(scene+1)/11*100}%"></i></div><div class="tour-nav"><button class="back" ${scene===0?'disabled':''} onclick="tourGo(scene-1)" aria-label="Previous question">←</button><span class="counter"><strong>${String(scene+1).padStart(2,'0')}</strong> / 11 questions</span><button class="next" onclick="tourGo(scene+1)">${scene===10?'Start again':'Next'} <span>→</span></button></div><p class="upnext">${scene===10?'WALKTHROUGH COMPLETE · EXPLORE FREELY':'UP NEXT · '+scenes[scene+1][0]}</p>`;document.querySelector('#answer').scrollTop=0;document.querySelector('#screen-label').textContent=s[0].toLowerCase();if(ready&&!free)frame.contentWindow.demoScene(scene)}
+function tourGo(i){scene=(i+scenes.length)%scenes.length;const s=scenes[scene];document.querySelector('#answer').innerHTML=`<div class="chapterline"><span class="qnumber">Q${String(scene+1).padStart(2,'0')} / 11</span><span>${s[0]}</span><span class="duration">≈ ${s[1]} sec</span></div><h1>${s[2]}</h1><ul class="answer-points">${s[4].map(x=>`<li>${x}</li>`).join('')}</ul><div class="mockup-note"><span class="noteicon">✧</span><div><small>ON THE MOCKUP</small><p>${s[5]}</p><button class="show-feature" onclick="replayFeature()">Show this feature ↗</button></div></div><div class="tags">${s[6].map(t=>`<span>${t}</span>`).join('')}</div><p class="source-note">Shanghai · Interactive university prototype<br>Homework questions · Proposed platform policies. Document checks, moderation and payments are simulated.</p>`;document.querySelector('#tour-footer').innerHTML=`<div class="track"><i style="width:${(scene+1)/11*100}%"></i></div><div class="tour-nav"><button class="back" ${scene===0?'disabled':''} onclick="tourGo(scene-1)" aria-label="Previous question">←</button><span class="counter"><strong>${String(scene+1).padStart(2,'0')}</strong> / 11 questions</span><button class="next" onclick="tourGo(scene+1)">${scene===10?'Start again':'Next'} <span>→</span></button></div><p class="upnext">${scene===10?'WALKTHROUGH COMPLETE · EXPLORE FREELY':'UP NEXT · '+scenes[scene+1][0]}</p>`;document.querySelector('#answer').scrollTop=0;document.querySelector('#screen-label').textContent=s[0].toLowerCase();if(ready&&!free)frame.contentWindow.demoScene(scene)}
 function chapters(){let el=document.querySelector('#chapter-overlay');el.hidden=false;el.innerHTML=`<div class="chapter-back" onclick="if(event.target===this)closeChapters()"><section class="chapter-card" role="dialog" aria-modal="true" aria-label="Presentation chapters"><header><div><small>11 QUESTIONS · 4 MINUTES</small><h2>Choose a chapter.</h2></div><button onclick="closeChapters()" aria-label="Close chapters">×</button></header>${scenes.map((s,i)=>`<button class="chapter-entry ${scene===i?'current':''}" onclick="closeChapters();tourGo(${i})"><b>${String(i+1).padStart(2,'0')}</b>${s[2]}</button>`).join('')}</section></div>`}
 function closeChapters(){document.querySelector('#chapter-overlay').hidden=true}function toggleFree(){free=!free;document.body.classList.toggle('free',free);document.querySelector('#mode').textContent=free?'Resume walkthrough →':'Explore freely ↗';if(!free)tourGo(scene)}
 frame.addEventListener('load',()=>{ready=typeof frame.contentWindow.demoScene==='function';tourGo(scene)});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeChapters();if(e.key==='ArrowRight')tourGo(scene+1);if(e.key==='ArrowLeft'&&scene>0)tourGo(scene-1)});tourGo(0);
